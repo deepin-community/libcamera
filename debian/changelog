@@ -1,3 +1,9 @@
+libcamera (0.7.0-2deepin2) unstable; urgency=medium
+
+  * Bump version to 0.7.0-2deepin2
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:37:19 +0800
+
 libcamera (0.7.0-2deepin1) unstable; urgency=medium
 
   * Disable documentation
